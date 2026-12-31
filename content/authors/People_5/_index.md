@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Hsiao Ching 蕭擎
+title: Ching Hsiao 蕭擎
 
 # Full name (for SEO)
 first_name: #Alice
